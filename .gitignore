@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.env*
+*.log
+*.bak
+*.tsbuildinfo
+.opencode/
+opencode-model-router.*.json*
